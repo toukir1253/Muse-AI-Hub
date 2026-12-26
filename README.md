@@ -1,21 +1,26 @@
 # Muse AI Hub — Android project
 
-A native Android starter project for a multi-provider AI account launcher.
+A native Android starter app for launching multiple AI provider websites.
 
-## Included in this first source version
+## Implemented in this build
 - Muse, ChatGPT, Gemini, Claude and Other AI provider tabs.
-- 50 Muse account slots displayed on the home screen.
-- Add, rename and remove Muse slots; slot names persist locally.
-- WebView session screen, return-to-account-list control and swipe-to-return gesture.
+- 50 Muse account slots on the home screen.
+- Add, rename and remove Muse slots; Muse slot names persist locally.
+- WebView screen with return-to-account-list control and swipe-to-return gesture.
 - Android runtime microphone permission request and WebView audio-capture permission bridge.
-- Muse website address can be entered in-app because the exact Muse service URL has not yet been confirmed.
+- Muse website address entry inside the app (the exact official Muse URL is still required).
 
-## Important limitations
-- This repository contains source code, NOT a compiled or device-tested APK.
-- Independent login sessions per account slot are NOT implemented. WebView cookies and website storage are shared by the app.
-- Provider chat history remains with each provider's website; this app does not sync it.
-- Voice behavior depends on the provider website, Android System WebView version and device support.
+## Build status
+- GitHub Actions debug APK build completed successfully on 26 December 2026.
+- Artifact: `Muse-AI-Hub-debug-apk`.
+- This is a debug APK. It has not yet been installed and tested on the user's Redmi device.
+
+## Known limitations — not presented as finished
+- **Independent account sessions are not implemented.** WebView cookies and website storage are shared, so signing into one slot may affect another.
+- Chat history stays with the provider website; this app does not sync or copy it.
+- Microphone permission is bridged, but real voice operation still requires testing with the correct Muse URL, provider site, Android System WebView and device.
+- ChatGPT/Gemini/Claude/Other AI currently open their public websites; this is not a native API integration.
 - No cloud sync, API key storage, proxying, or provider-limit bypass is included.
 
-## Build
+## Build locally
 Open the project in Android Studio with JDK 17 and Android SDK 35, then build the app debug APK.
